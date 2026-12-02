@@ -3,7 +3,7 @@
 Arbitrary place hexadecimal digits viewer of pi written in Rust.
 The library is based on the Bailey-Borwein-Plouffe formula (BBP formula) and Bellard's formula.
 
-```shell
+```sh
  $ pihex
 0: 243f 6a88 85a3 08d3 1319 8a2e 0370 7344
  $ pihex 1
@@ -30,27 +30,32 @@ Refer to `pihex --help` for further details.
 
 ### Homebrew
 
-```shell
+```sh
 brew install itchyny/tap/pihex
 ```
 
-### Build from crates.io
+### Prebuilt binaries
 
-```shell
-cargo install pihex
-```
+Download the archive for your platform from the
+[releases page](https://github.com/itchyny/pihex/releases).
 
 ### Using cargo-binstall
 
 With [cargo-binstall](https://github.com/cargo-bins/cargo-binstall), the prebuilt binary for your platform is installed from the releases page.
 
-```shell
+```sh
 cargo binstall pihex
 ```
 
 ### Build from source
 
-```shell
+```sh
+cargo install pihex
+```
+
+To install the latest development version:
+
+```sh
 cargo install --git https://github.com/itchyny/pihex
 ```
 
